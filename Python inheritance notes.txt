@@ -1,0 +1,23 @@
+OOPS :-
+oop is a model in this we use object without functions and actions and also use data rataher than logic.
+
+1. Encapsulation :-
+for avoiding name conflict in our code we use encapsulation for this and also we bind our data in encapsulation.
+It also avoid overwrite cases in our code.
+
+2. Abstraction :-
+Hiding inside class thing from outside class things.In simple,user can only see main things and if any things are not necessaary or imp it will hidden with the help of abstraction concept.
+EX:- wifi password In our house,we share  wifi pass to our own family member we dont share this password to outside people.like this example abstraction concept works.
+with the help of abstraction,we hide input and output inside process.
+3.Inheritance :-
+Parent child relationship is needed for Inheritance .In simple Child class can access all the properties of parent class with the help of inheritance.
+In this,new class inherit all the members like variables and methods of old class is called inheritance.
+Types:-
+1.Single :- Class is derived from one base class(parent class) its called single inheritance.
+
+4.Polymorphism:-
+Ex:- If we contact any enquiry for shopping related website at that time they tell us for this enquiry press 1 or for this press 2 in this case polymorphism concept is used.
+In simple,one function name but it behaves or work differently,polymorphism concept work like this.
+In this Input different,function same but its version is defined differently and then it generates output like this.
+After class if we write variable then for accessing that variable we use @classmethod.
+for writing this classmethod we have to write decorator.

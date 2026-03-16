@@ -1,0 +1,21 @@
+# TYPES OF TOKENS
+"""
+1. KEYWORDS :- Compiler & interpreter already know them we can't use them as variable name.
+ TRUE, FALSE, None, and, as, assert, def, 
+ class, continue, break, else, finally, 
+ elif, del, except, global, for, if,from,
+ import,raise,try, or,return,pass,nonlocal,in,not,is,lambda
+
+ 2. IDENTIFIERS :- used for naming variables,functios and arrays.we don't use keywords as identifiers.
+
+3. LITERALS :- it is data that are to be in variable and constraint.
+types of literls:-
+1. string literals :- 
+2. numeric literals :-
+3. boolean literals
+"""
+
+
+
+
+

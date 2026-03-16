@@ -1,0 +1,12 @@
+""" 
+Python Built-in datatype include Numeric types,Boolean type,Sequence type.
+
+To store Number types,such as integer,floats etc.
+python numbers include datatypes like int,float,long and complex data types.
+
+1. int
+2. float
+3.complex
+4. long :- python 2. version supports long data type but python b=3. varsion dont support it.
+
+"""

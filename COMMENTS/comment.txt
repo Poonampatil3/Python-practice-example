@@ -1,0 +1,6 @@
+""" Comments are used to provide extra detail about various aspects of a program.
+1. # (hash) :- single-line comments
+
+2. """ """(Triple quoted string) :- multi-line comments
+
+"""

@@ -1,0 +1,10 @@
+"""
+Loops :- It executes  a block of code and this code executes while the condition is true.
+
+Types of loops in python:-
+
+1. while loop :- It executes code when the condition is true.
+
+2. for loop  :- It is used when we can set how many times a statement is to be executed.
+
+3. do while loop :- 
